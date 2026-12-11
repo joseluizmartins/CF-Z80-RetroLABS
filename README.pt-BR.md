@@ -45,7 +45,7 @@ A **Rev D** foi criada para isso. Ela traz **memória RAM própria**, e assim a 
 | **A caminho** (mesma família das testadas) | TRS-80 Model I e Model III · Prológica CP-500 · Sysdata JR III Plus · Dismac D-8000 |
 | **Em desenvolvimento** (funcionando em emulador) | Altos 5-15 · Polymax Poly 901 (versão nacional do Altos ACS8000) · Prológica Sistema 600 · Intertec SuperBrain · Ringo R-470 |
 | **Primeiros testes** | Microdigital TK-90X (família ZX Spectrum) |
-| **No futuro** | Família ZX81 · outros compatíveis com o ZX Spectrum · Prológica Sistema 700 · família Altos ACS8000 |
+| **No futuro** | Família ZX81 · outros compatíveis com o ZX Spectrum · Prológica Sistema 700 · família Altos ACS8000 (ACS8000-1, ACS8000-2 e ACS8000-10) |
 
 Para receber a placa, a máquina precisa ter o Z80 num soquete, e não soldado direto na placa-mãe.
 
