@@ -43,9 +43,9 @@ A **Rev D** foi criada para isso. Ela traz **memória RAM própria**, e assim a 
 | --- | --- |
 | **Funcionando, testada na máquina real** | Prológica CP-300 · Digitus DGT-100 / DGT-1000 |
 | **A caminho** (mesma família das testadas) | TRS-80 Model I e Model III · Prológica CP-500 · Sysdata JR III Plus · Dismac D-8000 |
-| **Em desenvolvimento** (funcionando em emulador) | Altos 5-15 · Polymax Poly 901 · Prológica Sistema 600 · Intertec SuperBrain · Ringo R-470 |
+| **Em desenvolvimento** (funcionando em emulador) | Altos 5-15 · Polymax Poly 901 (versão nacional do Altos ACS8000) · Prológica Sistema 600 · Intertec SuperBrain · Ringo R-470 |
 | **Primeiros testes** | Microdigital TK-90X (família ZX Spectrum) |
-| **No futuro** | Família ZX81 · outros compatíveis com o ZX Spectrum · Prológica Sistema 700 · família Altos |
+| **No futuro** | Família ZX81 · outros compatíveis com o ZX Spectrum · Prológica Sistema 700 · família Altos ACS8000 |
 
 Para receber a placa, a máquina precisa ter o Z80 num soquete, e não soldado direto na placa-mãe.
 
@@ -53,7 +53,7 @@ Para receber a placa, a máquina precisa ter o Z80 num soquete, e não soldado d
 
 Conforme a máquina, a placa dá boot pelo cartão com:
 - **LDOS / LS-DOS** e **DIGIDOS**, na linha TRS-80 e nos compatíveis nacionais;
-- **CP/M**, nos Altos, no Polymax e na família SuperBrain;
+- **CP/M**, nos Altos (família ACS8000 e 5-15), no Polymax e na família SuperBrain;
 - e os programas de cada máquina, na linha Sinclair (ZX81 e Spectrum).
 
 ## Ferramentas

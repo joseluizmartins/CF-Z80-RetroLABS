@@ -43,11 +43,11 @@ That is what the **Rev D** is for. It carries **its own RAM**, so the machine ge
 | --- | --- |
 | **Working, tested on real hardware** | Prológica CP-300 · Digitus DGT-100 / DGT-1000 |
 | **Coming next** (same family as the tested ones) | TRS-80 Model I and Model III · Prológica CP-500 · Sysdata JR III Plus · Dismac D-8000 |
-| **In development** (working in emulation) | Altos 5-15 · Polymax Poly 901 · Prológica Sistema 600 · Intertec SuperBrain · Ringo R-470 |
+| **In development** (working in emulation) | Altos 5-15 · Polymax Poly 901 (Brazilian version of the Altos ACS8000) · Prológica Sistema 600 · Intertec SuperBrain · Ringo R-470 |
 | **Early tests** | Microdigital TK-90X (ZX Spectrum family) |
-| **Future** | ZX81 family · other ZX Spectrum compatibles · Prológica Sistema 700 · Altos family |
+| **Future** | ZX81 family · other ZX Spectrum compatibles · Prológica Sistema 700 · Altos ACS8000 family |
 
-Many of these are Brazilian machines from the 1980s, often compatible with well-known foreign computers: the CP-300, CP-500, DGT-100, Sysdata and Dismac belong to the TRS-80 family, the Ringo to the ZX81 family, the TK-90X to the ZX Spectrum family, and the Sistema 600 is a version of the Intertec SuperBrain.
+Many of these are Brazilian machines from the 1980s, often compatible with well-known foreign computers: the CP-300, CP-500, DGT-100, Sysdata and Dismac belong to the TRS-80 family, the Ringo to the ZX81 family, the TK-90X to the ZX Spectrum family, the Polymax Poly 901 is a version of the Altos ACS8000, and the Sistema 600 is a version of the Intertec SuperBrain.
 
 To take the board, a machine needs its Z80 in a socket, not soldered directly to the motherboard.
 
@@ -55,7 +55,7 @@ To take the board, a machine needs its Z80 in a socket, not soldered directly to
 
 Depending on the machine, the board boots from the card with:
 - **LDOS / LS-DOS** and **DIGIDOS**, on the TRS-80 line and its Brazilian compatibles;
-- **CP/M**, on the Altos, the Polymax and the SuperBrain family;
+- **CP/M**, on the Altos (ACS8000 family and 5-15), the Polymax and the SuperBrain family;
 - and each machine's own software, on the Sinclair line (ZX81 and Spectrum).
 
 ## Tools
