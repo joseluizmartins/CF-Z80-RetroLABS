@@ -37,24 +37,67 @@ The project also aims to bring **CP/M** to machines that would otherwise need ma
 
 That is what the **Rev D** is for. It carries **its own RAM**, so the machine gets the room CP/M needs without being modified. The usual rule still applies: remove the board and the machine is back to what it was.
 
+## Brazilian computers, in a nutshell
+
+From the late 1970s into the early 1990s, Brazil restricted imports of computers under a policy known as the *market reserve* (*reserva de mercado*). Local companies such as Prológica, Microdigital, Digitus, Dismac, Sysdata, Polymax and Ritas filled the gap by making their own versions of well-known foreign computers. Some were licensed, many were not, and almost all of them added something of their own.
+
+That is why many machines below have names you may never have heard of, though inside they are close relatives of computers you probably know. The table gives the foreign equivalent of each one.
+
 ## Which machines
 
-| Status | Machines |
-| --- | --- |
-| **Working, tested on real hardware** | Prológica CP-300 · Digitus DGT-100 / DGT-1000 |
-| **Coming next** (same family as the tested ones) | TRS-80 Model I and Model III · Prológica CP-500 · Sysdata JR III Plus · Dismac D-8000 |
-| **In development** (working in emulation) | Altos ACS8000-1, ACS8000-2 and ACS8000-10 · Polymax Poly 901 (Brazilian version of the ACS8000) · Altos 5-15 · Prológica Sistema 600 · Intertec SuperBrain · Ringo R-470 |
-| **Early tests** | Microdigital TK-90X (ZX Spectrum family) |
-| **Future** | ZX81 family · other ZX Spectrum compatibles · Prológica Sistema 700 |
+**Status:** ✅ working, tested on real hardware · 🔜 coming next (same family as a tested machine) · 🧪 in development (working in emulation, bench tests next) · 🔬 early tests · 🕓 future
 
-Many of these are Brazilian machines from the 1980s, often compatible with well-known foreign computers: the CP-300, CP-500, DGT-100, Sysdata and Dismac belong to the TRS-80 family, the Ringo to the ZX81 family, the TK-90X to the ZX Spectrum family, the Polymax Poly 901 is a version of the Altos ACS8000, and the Sistema 600 is a version of the Intertec SuperBrain.
+### TRS-80 family
+
+| Machine | Maker | What it is | Status |
+| --- | --- | --- | --- |
+| CP-300 | Prológica (Brazil) | TRS-80 Model III compatible | ✅ |
+| DGT-100 / DGT-1000 | Digitus (Brazil) | TRS-80 Model I compatible | ✅ |
+| CP-500 | Prológica (Brazil) | TRS-80 Model III compatible, with built-in monitor and drives | 🔜 |
+| JR III Plus | Sysdata (Brazil) | TRS-80 compatible | 🔜 |
+| D-8000 | Dismac (Brazil) | TRS-80 Model I compatible | 🔜 |
+| TRS-80 Model I and Model III | Tandy / Radio Shack (USA) | The originals | 🔜 |
+
+### Altos ACS8000 family
+
+| Machine | Maker | What it is | Status |
+| --- | --- | --- | --- |
+| ACS8000-1, ACS8000-2, ACS8000-10 | Altos (USA) | The originals: Z80 CP/M business computers | 🧪 |
+| Poly 901 | Polymax (Brazil) | A modified ACS8000-1 without the floppy controller, made to work on a MUX network | 🧪 |
+| Poly 201 DP | Polymax (Brazil) | A clone of the ACS8000-2 | 🕓 |
+| Altos 5-15 | Altos (USA) | A later, more compact Altos CP/M machine | 🧪 |
+
+### Intertec SuperBrain family
+
+| Machine | Maker | What it is | Status |
+| --- | --- | --- | --- |
+| SuperBrain (QD 3.05 and 4.003) | Intertec (USA) | The original all-in-one CP/M computer | 🧪 |
+| Sistema 600 | Prológica (Brazil) | Brazilian version of the SuperBrain | 🧪 |
+| Sistema 700 | Prológica (Brazil) | Also from the SuperBrain family (waiting for its ROM to be found) | 🕓 |
+
+### Sinclair ZX81 family
+
+| Machine | Maker | What it is | Status |
+| --- | --- | --- | --- |
+| Ringo R-470 | Ritas (Brazil) | ZX81 compatible, with extras of its own | 🧪 |
+| TK82C, TK83, TK85 | Microdigital (Brazil) | ZX81 compatibles; the TK85 is the most common | 🕓 |
+| CP-200 | Prológica (Brazil) | ZX81 compatible | 🕓 |
+| ZX81 / Timex Sinclair 1000 | Sinclair (UK) / Timex (USA) | The originals | 🕓 |
+
+### Sinclair ZX Spectrum family
+
+| Machine | Maker | What it is | Status |
+| --- | --- | --- | --- |
+| TK-90X | Microdigital (Brazil) | ZX Spectrum 48K compatible | 🔬 |
+| TK-95 | Microdigital (Brazil) | Improved successor of the TK-90X, also Spectrum compatible | 🕓 |
+| ZX Spectrum 48K | Sinclair (UK) | The original | 🕓 |
 
 To take the board, a machine needs its Z80 in a socket, not soldered directly to the motherboard.
 
 ## Operating systems
 
 Depending on the machine, the board boots from the card with:
-- **LDOS / LS-DOS** and **DIGIDOS**, on the TRS-80 line and its Brazilian compatibles;
+- **LDOS / LS-DOS**, on the TRS-80 line, and **DIGIDOS**, the Digitus DOS, on the DGT machines;
 - **CP/M**, on the Altos (ACS8000 family and 5-15), the Polymax and the SuperBrain family;
 - and each machine's own software, on the Sinclair line (ZX81 and Spectrum).
 

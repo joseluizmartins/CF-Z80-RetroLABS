@@ -37,22 +37,67 @@ Outra ideia do projeto é levar o **CP/M** a máquinas que, para rodá-lo, preci
 
 A **Rev D** foi criada para isso. Ela traz **memória RAM própria**, e assim a máquina ganha o espaço de que o CP/M precisa sem que se mexa nela. Vale a mesma regra de sempre: tirou a placa, a máquina volta a ser o que era.
 
+## Os computadores nacionais, em poucas palavras
+
+Do fim dos anos 1970 ao começo dos anos 1990, a **reserva de mercado** limitou a importação de computadores no Brasil. Empresas nacionais como Prológica, Microdigital, Digitus, Dismac, Sysdata, Polymax e Ritas fizeram as suas versões de computadores estrangeiros conhecidos. Algumas eram licenciadas, muitas não, e quase todas traziam alguma coisa própria.
+
+Por isso a lista abaixo tem nomes que um estrangeiro nunca ouviu, mas que por dentro são parentes próximos de máquinas famosas. A tabela mostra o equivalente estrangeiro de cada uma.
+
 ## Em quais máquinas funciona
 
-| Situação | Máquinas |
-| --- | --- |
-| **Funcionando, testada na máquina real** | Prológica CP-300 · Digitus DGT-100 / DGT-1000 |
-| **A caminho** (mesma família das testadas) | TRS-80 Model I e Model III · Prológica CP-500 · Sysdata JR III Plus · Dismac D-8000 |
-| **Em desenvolvimento** (funcionando em emulador) | Altos ACS8000-1, ACS8000-2 e ACS8000-10 · Polymax Poly 901 (versão nacional do ACS8000) · Altos 5-15 · Prológica Sistema 600 · Intertec SuperBrain · Ringo R-470 |
-| **Primeiros testes** | Microdigital TK-90X (família ZX Spectrum) |
-| **No futuro** | Família ZX81 · outros compatíveis com o ZX Spectrum · Prológica Sistema 700 |
+**Situação:** ✅ funcionando, testada na máquina real · 🔜 a caminho (mesma família de uma testada) · 🧪 em desenvolvimento (funcionando em emulador, bancada a seguir) · 🔬 primeiros testes · 🕓 no futuro
+
+### Família TRS-80
+
+| Máquina | Fabricante | O que é | Situação |
+| --- | --- | --- | --- |
+| CP-300 | Prológica | Compatível com o TRS-80 Model III | ✅ |
+| DGT-100 / DGT-1000 | Digitus | Compatível com o TRS-80 Model I | ✅ |
+| CP-500 | Prológica | Compatível com o TRS-80 Model III, com monitor e drives embutidos | 🔜 |
+| JR III Plus | Sysdata | Compatível com o TRS-80 | 🔜 |
+| D-8000 | Dismac | Compatível com o TRS-80 Model I | 🔜 |
+| TRS-80 Model I e Model III | Tandy / Radio Shack (EUA) | Os originais | 🔜 |
+
+### Família Altos ACS8000
+
+| Máquina | Fabricante | O que é | Situação |
+| --- | --- | --- | --- |
+| ACS8000-1, ACS8000-2, ACS8000-10 | Altos (EUA) | Os originais: computadores comerciais Z80 com CP/M | 🧪 |
+| Poly 901 | Polymax | ACS8000-1 modificado, sem a controladora de disquete, feito para trabalhar numa rede MUX | 🧪 |
+| Poly 201 DP | Polymax | Clone do ACS8000-2 | 🕓 |
+| Altos 5-15 | Altos (EUA) | Máquina CP/M mais nova e compacta da Altos | 🧪 |
+
+### Família Intertec SuperBrain
+
+| Máquina | Fabricante | O que é | Situação |
+| --- | --- | --- | --- |
+| SuperBrain (QD 3.05 e 4.003) | Intertec (EUA) | O original: computador CP/M tudo-em-um | 🧪 |
+| Sistema 600 | Prológica | Versão nacional do SuperBrain | 🧪 |
+| Sistema 700 | Prológica | Também da família SuperBrain (aguardando a ROM ser encontrada) | 🕓 |
+
+### Família Sinclair ZX81
+
+| Máquina | Fabricante | O que é | Situação |
+| --- | --- | --- | --- |
+| Ringo R-470 | Ritas | Compatível com o ZX81, com recursos próprios | 🧪 |
+| TK82C, TK83, TK85 | Microdigital | Compatíveis com o ZX81; o TK85 é o mais comum | 🕓 |
+| CP-200 | Prológica | Compatível com o ZX81 | 🕓 |
+| ZX81 / Timex Sinclair 1000 | Sinclair (Reino Unido) / Timex (EUA) | Os originais | 🕓 |
+
+### Família Sinclair ZX Spectrum
+
+| Máquina | Fabricante | O que é | Situação |
+| --- | --- | --- | --- |
+| TK-90X | Microdigital | Compatível com o ZX Spectrum 48K | 🔬 |
+| TK-95 | Microdigital | Sucessor melhorado do TK-90X, também compatível com o Spectrum | 🕓 |
+| ZX Spectrum 48K | Sinclair (Reino Unido) | O original | 🕓 |
 
 Para receber a placa, a máquina precisa ter o Z80 num soquete, e não soldado direto na placa-mãe.
 
 ## Sistemas operacionais
 
 Conforme a máquina, a placa dá boot pelo cartão com:
-- **LDOS / LS-DOS** e **DIGIDOS**, na linha TRS-80 e nos compatíveis nacionais;
+- **LDOS / LS-DOS**, na linha TRS-80, e **DIGIDOS**, o DOS da Digitus, nos DGT;
 - **CP/M**, nos Altos (família ACS8000 e 5-15), no Polymax e na família SuperBrain;
 - e os programas de cada máquina, na linha Sinclair (ZX81 e Spectrum).
 
