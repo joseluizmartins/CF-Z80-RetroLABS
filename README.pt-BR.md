@@ -31,6 +31,12 @@ A CF-Z80 nasceu para ser **acessível, feita com peças fáceis de encontrar, e 
 - **Para voltar ao original, basta tirar a placa** e devolver o Z80 ao soquete.
 - Em algumas máquinas, a placa preserva até a tela de abertura de fábrica.
 
+## CP/M onde antes não cabia
+
+Outra ideia do projeto é levar o **CP/M** a máquinas que, para rodá-lo, precisariam de uma intervenção grande no hardware: expansão de memória, mudança no mapa de memória, modificações profundas na placa-mãe.
+
+A **Rev D** foi criada para isso. Ela traz **memória RAM própria**, e assim a máquina ganha o espaço de que o CP/M precisa sem que se mexa nela. Vale a mesma regra de sempre: tirou a placa, a máquina volta a ser o que era.
+
 ## Em quais máquinas funciona
 
 | Situação | Máquinas |
@@ -50,11 +56,15 @@ Conforme a máquina, a placa dá boot pelo cartão com:
 - **CP/M**, nos Altos, no Polymax e na família SuperBrain;
 - e os programas de cada máquina, na linha Sinclair (ZX81 e Spectrum).
 
-Junto com a placa vêm ferramentas para montar as imagens do cartão, inclusive a partir das imagens de disquete usadas no Gotek.
+## Ferramentas
+
+O projeto também disponibiliza:
+- um **gerenciador de imagens** para montar e organizar o conteúdo do cartão no PC, inclusive a partir das imagens de disquete usadas no Gotek;
+- um **navegador de arquivos no estilo do XTREE**, que roda na própria máquina, com uma versão para cada sistema operacional, para navegar pelas partições e pelos arquivos do cartão.
 
 ## Situação do projeto
 
-O primeiro lote está sendo montado à mão. A placa principal já funciona na máquina real, e há versões menores para caber dentro do gabinete do TRS-80 e do Ringo.
+O primeiro lote está sendo montado à mão. A placa principal já funciona na máquina real, e há versões menores para caber dentro do gabinete do TRS-80 e do Ringo. A Rev D, com RAM própria, está em desenvolvimento.
 
 ## Quem faz
 

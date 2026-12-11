@@ -31,6 +31,12 @@ The CF-Z80 was made to be **affordable, built from easy-to-find parts, and respe
 - **To go back to stock, just remove the board** and put the Z80 back in its socket.
 - On some machines the board even keeps the original factory startup screen.
 
+## CP/M where it didn't fit before
+
+The project also aims to bring **CP/M** to machines that would otherwise need major hardware work to run it: memory expansion, a changed memory map, deep modifications to the motherboard.
+
+That is what the **Rev D** is for. It carries **its own RAM**, so the machine gets the room CP/M needs without being modified. The usual rule still applies: remove the board and the machine is back to what it was.
+
 ## Which machines
 
 | Status | Machines |
@@ -52,11 +58,15 @@ Depending on the machine, the board boots from the card with:
 - **CP/M**, on the Altos, the Polymax and the SuperBrain family;
 - and each machine's own software, on the Sinclair line (ZX81 and Spectrum).
 
-The board comes with tools for building card images, including from the floppy images used with Gotek drives.
+## Tools
+
+The project also provides:
+- an **image manager** for building and organizing the card's contents on a PC, including from the floppy images used with Gotek drives;
+- an **XTree-style file browser** that runs on the machine itself, with a version for each operating system, for browsing the card's partitions and files.
 
 ## Project status
 
-The first batch is being assembled by hand. The main board is working on real hardware, and smaller versions are being made to fit inside the TRS-80 and Ringo cases.
+The first batch is being assembled by hand. The main board is working on real hardware, and smaller versions are being made to fit inside the TRS-80 and Ringo cases. The Rev D, with its own RAM, is in development.
 
 ## Who makes it
 
