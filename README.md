@@ -104,8 +104,62 @@ Depending on the machine, the board boots from the card with:
 ## Tools
 
 The project also provides:
-- an **image manager** for building and organizing the card's contents on a PC, including from the floppy images used with Gotek drives;
+- the **[RetroLABS CF-Z80 Image Studio](https://github.com/joseluizmartins/RetroLABS-CFZ80-Image-Studio)**, an image manager for building and organizing the card's contents on a PC, including from the floppy images used with Gotek drives (download coming soon);
 - an **XTree-style file browser** that runs on the machine itself, with a version for each operating system, for browsing the card's partitions and files.
+
+## How to use it
+
+A quick guide, from opening the box to booting the machine. Each machine's manual has the details.
+
+### 1. Before you start
+
+- **Check that the Z80 is in a socket.** Open the machine and find the processor (a 40-pin chip marked Z80). If it is soldered to the motherboard, the board will not fit.
+- **Tell us which machine you have when you order.** The board comes set up for it.
+- **Get a CompactFlash card**, plus a card reader for your PC.
+
+### 2. Prepare the card on your PC
+
+1. Open the **RetroLABS CF-Z80 Image Studio** and create a new card.
+2. Pick the card type that matches your machine: TRS-80 (LDOS), Altos, Polymax, SuperBrain, ZX81 or Spectrum.
+3. Add your programs and games. You can bring them in straight from the floppy images you use with a Gotek drive.
+4. Choose **Write to CF card** and wait for the write and the check that follows.
+
+### 3. Install the board
+
+1. **Turn the machine off and unplug it** from the wall.
+2. Before touching the chips, touch a grounded metal surface to discharge static.
+3. **Note which way the Z80 faces.** The notch or dot on the chip marks pin 1. Take a photo if it helps.
+4. Lift the Z80 out gently and evenly, ideally with a chip puller, so you don't bend any pins.
+5. Plug the CF-Z80 into the empty socket, **with pin 1 on the same side** as the original chip.
+6. Put the Z80 into the socket on top of the CF-Z80, **again with pin 1 on the same side**.
+7. Connect the card cable and put the card in. On some machines the card fits in an opening of the case, with a 3D-printed bracket.
+
+### 4. Turn it on
+
+- The machine starts as usual, and on most machines you will see its own startup screen with RetroLABS added.
+- The operating system then **boots from the card**: LDOS, DIGIDOS or CP/M, depending on the machine.
+- On the SuperBrain and the Sistema 600, **hold down a key while turning on** to boot from the floppy drive instead of the card.
+
+### 5. Everyday use
+
+- The card's volumes show up as the machine's drives.
+- To browse them, use the **XTree-style file browser**, which runs on the machine itself.
+- To change what is on the card:
+  1. Turn the machine off.
+  2. Take out the card.
+  3. Edit it on your PC with the Image Studio.
+  4. Put it back.
+- **Make backups.** The Image Studio can read the whole card into a file on your PC.
+
+### 6. Going back to stock
+
+Do the installation in reverse: take out the CF-Z80 and put the Z80 back in its socket, with pin 1 in the right place. The machine is exactly as it was.
+
+### Good habits
+
+- **Never put in or take out the card with the machine on.**
+- If the screen fills with garbage and no message appears, turn the machine off and check that the board and the Z80 are fully seated, with pin 1 the right way round.
+- If a message about the card appears, the hardware is fine. Check the card, or write it again with the Image Studio.
 
 ## Project status
 

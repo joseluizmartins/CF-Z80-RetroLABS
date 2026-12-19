@@ -104,8 +104,62 @@ Conforme a máquina, a placa dá boot pelo cartão com:
 ## Ferramentas
 
 O projeto também disponibiliza:
-- um **gerenciador de imagens** para montar e organizar o conteúdo do cartão no PC, inclusive a partir das imagens de disquete usadas no Gotek;
+- o **[RetroLABS CF-Z80 Image Studio](https://github.com/joseluizmartins/RetroLABS-CFZ80-Image-Studio/blob/main/README.pt-BR.md)**, gerenciador de imagens para montar e organizar o conteúdo do cartão no PC, inclusive a partir das imagens de disquete usadas no Gotek (download em breve);
 - um **navegador de arquivos no estilo do XTREE**, que roda na própria máquina, com uma versão para cada sistema operacional, para navegar pelas partições e pelos arquivos do cartão.
+
+## Como usar
+
+Este é um guia rápido, da caixa até o boot. O manual de cada máquina traz os detalhes.
+
+### 1. Antes de começar
+
+- **Confira se o Z80 está num soquete.** Abra a máquina e procure o processador, um CI de 40 pinos marcado Z80. Se ele estiver soldado na placa-mãe, a placa não serve.
+- **Na encomenda, informe qual é a sua máquina.** A placa vai pronta para ela.
+- **Tenha um cartão CompactFlash** e um leitor de cartão para o PC.
+
+### 2. Preparar o cartão no PC
+
+1. Abra o **RetroLABS CF-Z80 Image Studio** e crie um cartão novo.
+2. Escolha o tipo de cartão da sua máquina: TRS-80 (LDOS), Altos, Polymax, SuperBrain, ZX81 ou Spectrum.
+3. Acrescente os seus programas e jogos. Eles podem vir direto das imagens de disquete que você usa no Gotek.
+4. Escolha **Gravar no cartão CF** e espere a gravação e a conferência que vem em seguida.
+
+### 3. Instalar a placa
+
+1. **Desligue a máquina e tire o plugue da tomada.**
+2. Antes de mexer nos CIs, encoste a mão num metal aterrado para descarregar a estática.
+3. **Anote a posição do Z80.** O chanfro ou a bolinha no CI marca o pino 1. Se ajudar, tire uma foto.
+4. Retire o Z80 com cuidado e por igual, de preferência com um extrator de CI, para não entortar os pinos.
+5. Encaixe a CF-Z80 no soquete vazio, **com o pino 1 do mesmo lado** do CI original.
+6. Coloque o Z80 no soquete de cima da CF-Z80, **de novo com o pino 1 do mesmo lado**.
+7. Ligue o cabo do cartão e encaixe o cartão. Em algumas máquinas o cartão fica numa abertura do gabinete, com um suporte impresso em 3D.
+
+### 4. Ligar
+
+- A máquina liga como sempre. Na maioria delas aparece a própria tela de abertura, com a RetroLABS acrescentada.
+- Em seguida o sistema operacional **dá boot pelo cartão**: LDOS, DIGIDOS ou CP/M, conforme a máquina.
+- No SuperBrain e no Sistema 600, **segure uma tecla apertada ao ligar** para dar boot pelo drive de disquete em vez do cartão.
+
+### 5. No dia a dia
+
+- Os volumes do cartão aparecem como drives da máquina.
+- Para navegar por eles, use o **navegador de arquivos no estilo do XTREE**, que roda na própria máquina.
+- Para trocar o conteúdo do cartão:
+  1. Desligue a máquina.
+  2. Tire o cartão.
+  3. Edite o cartão no PC com o Image Studio.
+  4. Coloque o cartão de volta.
+- **Faça cópias de segurança.** O Image Studio lê o cartão inteiro para um arquivo no PC.
+
+### 6. Voltar ao original
+
+Faça a instalação ao contrário: tire a CF-Z80 e devolva o Z80 ao soquete, com o pino 1 no lugar certo. A máquina fica exatamente como era.
+
+### Bons hábitos
+
+- **Nunca coloque nem tire o cartão com a máquina ligada.**
+- Se a tela encher de lixo e nenhuma mensagem aparecer, desligue e confira se a placa e o Z80 estão bem encaixados, com o pino 1 do lado certo.
+- Se aparecer uma mensagem sobre o cartão, o hardware está bem. Confira o cartão, ou grave-o de novo com o Image Studio.
 
 ## Situação do projeto
 
