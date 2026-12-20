@@ -65,7 +65,7 @@ That is why many machines below have names you may never have heard of, though i
 | ACS8000-1, ACS8000-2, ACS8000-10 | Altos (USA) | The originals: Z80 CP/M business computers | 🧪 |
 | Poly 901 | Polymax (Brazil) | A modified ACS8000-1 without the floppy controller, made to work on a MUX network | 🧪 |
 | Poly 201 DP | Polymax (Brazil) | A clone of the ACS8000-2 | 🕓 |
-| Altos 5-15 | Altos (USA) | A later, more compact Altos CP/M machine | 🧪 |
+| Altos 5-15 | Altos (USA) | A later, more compact Altos CP/M machine. **[CP/M from the card, floppy as E:](ALTOS_5-15.md)** | ✅ |
 
 ### Intertec SuperBrain family
 
@@ -163,7 +163,7 @@ Do the installation in reverse: take out the CF-Z80 and put the Z80 back in its 
 
 ## Project status
 
-The first batch is being assembled by hand. The main board is working on real hardware, and smaller versions are being made to fit inside the TRS-80 and Ringo cases. The Rev D, with its own RAM, is in development.
+The first batch is being assembled by hand. The main board is working on real hardware (CP-300, DGT-100 and, since December 2026, the [Altos 5-15](ALTOS_5-15.md)), and smaller versions are being made to fit inside the TRS-80 and Ringo cases. The Rev D, with its own RAM, is in development.
 
 ## Who makes it
 
