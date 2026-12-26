@@ -34,6 +34,25 @@ Todo o resto é o hardware do próprio Altos:
 
 Ou seja: não é um computador novo dentro do Altos. É o próprio Altos, com um disco rígido acrescentado pelo soquete do processador.
 
+## O próximo: OASIS 5.6 (funcionando no nosso emulador)
+
+**Situação: 🧪 roda no nosso emulador do 5-15, falta o teste na máquina real (24 de dezembro de 2026).**
+
+O OASIS, o sistema multiusuário que também vinha no 5-15, agora dá boot pelo mesmo cartão CompactFlash. O cartão guarda os dois sistemas: uma posição das chaves da placa escolhe o CP/M, outra escolhe o OASIS.
+
+- **O drive S do OASIS é o cartão**: o "OASIS 5.6 Boot Disk for Altos 5-15AD" original, com os programas e as contas.
+- **O drive A do OASIS é o disquete de verdade**, no segundo drive do 5-15, como no sistema original. Copiar arquivos entre o cartão e um disquete é um `COPYFILE`.
+- O OASIS original fica como era. Só a rotina de disquete foi trocada, para que o drive S vá para o cartão.
+
+Estas telas vêm do nosso emulador, rodando a mesma flash e a mesma imagem de cartão que vão para a máquina real:
+
+| | |
+| --- | --- |
+| ![Boot pela CF-Z80](images/altos515_oasis_1_boot_placa.png) | ![OASIS carregado do cartão, logon](images/altos515_oasis_2_logon.png) |
+| Boot pelo MONITOR 7.02 original, depois o OASIS carrega do cartão | O OASIS 5.6 sobe e aceita o logon |
+| ![FILELIST mostra S e A](images/altos515_oasis_3_filelist.png) | ![LIST de um arquivo no disquete](images/altos515_oasis_4_list_disquete.png) |
+| `FILELIST`: o mesmo arquivo no drive S (cartão) e no drive A (disquete) | `LIST` de um arquivo lido do disquete |
+
 ## O que aprendemos no caminho
 
 - **O 5-15 é exigente com a memória enquanto a ROM de boot está ligada.** O monitor original nunca lê a memória baixa antes de desligar a ROM de boot. O nosso primeiro código de boot lia, e a máquina ficava muda. A versão final dá boot pelo próprio monitor original e guarda a sua área de trabalho na parte da memória que está sempre disponível.
@@ -44,8 +63,8 @@ Ou seja: não é um computador novo dentro do Altos. É o próprio Altos, com um
 
 - **Uma nova revisão da placa**, que cabe muito melhor na placa-mãe do 5-15.
 - **O cartão CF no painel traseiro**: a **abertura de expansão JY** vai receber o cartão, para trocar de cartão sem abrir a máquina.
-- **O segundo drive de disquete** como F:.
-- **O OASIS** no Altos.
+- **O segundo drive de disquete** como F: no CP/M (achamos como o 5-15 o seleciona trabalhando no OASIS).
+- **O OASIS na máquina real** (já roda no emulador, veja acima).
 
 ## Por que isso importa para nós
 

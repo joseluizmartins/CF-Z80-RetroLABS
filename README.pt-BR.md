@@ -65,7 +65,7 @@ Por isso a lista abaixo tem nomes que um estrangeiro nunca ouviu, mas que por de
 | ACS8000-1, ACS8000-2, ACS8000-10 | Altos (EUA) | Os originais: computadores comerciais Z80 com CP/M | 🧪 |
 | Poly 901 | Polymax | ACS8000-1 modificado, sem a controladora de disquete, feito para trabalhar numa rede MUX | 🧪 |
 | Poly 201 DP | Polymax | Clone do ACS8000-2 | 🕓 |
-| Altos 5-15 | Altos (EUA) | Máquina CP/M mais nova e compacta da Altos. **[CP/M pelo cartão, disquete como E:](ALTOS_5-15.pt-BR.md)** | ✅ |
+| Altos 5-15 | Altos (EUA) | Máquina CP/M mais nova e compacta da Altos. **[CP/M pelo cartão, disquete como E:; OASIS no emulador](ALTOS_5-15.pt-BR.md)** | ✅ |
 
 ### Família Intertec SuperBrain
 

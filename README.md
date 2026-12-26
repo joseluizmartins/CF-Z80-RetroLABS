@@ -65,7 +65,7 @@ That is why many machines below have names you may never have heard of, though i
 | ACS8000-1, ACS8000-2, ACS8000-10 | Altos (USA) | The originals: Z80 CP/M business computers | 🧪 |
 | Poly 901 | Polymax (Brazil) | A modified ACS8000-1 without the floppy controller, made to work on a MUX network | 🧪 |
 | Poly 201 DP | Polymax (Brazil) | A clone of the ACS8000-2 | 🕓 |
-| Altos 5-15 | Altos (USA) | A later, more compact Altos CP/M machine. **[CP/M from the card, floppy as E:](ALTOS_5-15.md)** | ✅ |
+| Altos 5-15 | Altos (USA) | A later, more compact Altos CP/M machine. **[CP/M from the card, floppy as E:; OASIS in the emulator](ALTOS_5-15.md)** | ✅ |
 
 ### Intertec SuperBrain family
 

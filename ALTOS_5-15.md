@@ -34,6 +34,25 @@ Everything else is the Altos' own hardware:
 
 So this is not a new computer inside the Altos. It is the Altos itself, with a hard disk added through the CPU socket.
 
+## Next up: OASIS 5.6 (working in our emulator)
+
+**Status: 🧪 runs in our 5-15 emulator, real-hardware test pending (December 24, 2026).**
+
+OASIS, the multi-user operating system the 5-15 also shipped with, now boots from the same CompactFlash card. The card holds both systems: one switch setting on the board picks CP/M, another picks OASIS.
+
+- **OASIS drive S is the card**: the original "OASIS 5.6 Boot Disk for Altos 5-15AD", with its programs and accounts.
+- **OASIS drive A is the real floppy**, in the 5-15's second drive, just like the original system. Copying files between the card and a floppy is a single `COPYFILE`.
+- The original OASIS is left as it was. Only its floppy routine was changed, so that drive S goes to the card.
+
+These screens come from our emulator, running the same flash and card image that go on the real machine:
+
+| | |
+| --- | --- |
+| ![Boot through the CF-Z80](images/altos515_oasis_1_boot_placa.png) | ![OASIS loaded from the card, logon](images/altos515_oasis_2_logon.png) |
+| Boot through the original MONITOR 7.02, then OASIS loads from the card | OASIS 5.6 comes up and accepts the logon |
+| ![FILELIST shows S and A](images/altos515_oasis_3_filelist.png) | ![LIST of a file on the floppy](images/altos515_oasis_4_list_disquete.png) |
+| `FILELIST`: the same file on drive S (card) and drive A (floppy) | `LIST` of a file read from the floppy |
+
 ## What we learned on the way
 
 - **The 5-15 is picky about memory while the boot ROM is on.** The original monitor never reads low memory until it has switched the boot ROM off. Our first boot code did, and the machine stayed silent. The final version boots through the original monitor itself and keeps its work area in the part of memory that is always available.
@@ -44,8 +63,8 @@ So this is not a new computer inside the Altos. It is the Altos itself, with a h
 
 - **A new board revision** that fits much better on the 5-15 motherboard.
 - **The CF card on the back panel**: the **JY expansion opening** will hold the card, so you can swap cards without opening the machine.
-- **The second floppy drive** as F:.
-- **OASIS** on the Altos.
+- **OASIS on the real machine** (it already runs in the emulator, see above).
+- **The second floppy drive** as F: in CP/M (we found how the 5-15 selects it while working on OASIS).
 
 ## Why it matters to us
 
